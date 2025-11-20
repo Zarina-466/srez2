@@ -1,0 +1,23 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="srez2.Views.CalculatorPage">
+
+	<Grid Margin="20">
+		<StackPanel Spacing="15">
+			<TextBlock Text=" Калькулятор комплектов"
+                       FontSize="20" FontWeight="Bold"/>
+
+			<Border Background="#E8F4FD" Padding="15" CornerRadius="5">
+				<StackPanel Spacing="10">
+					<TextBlock Text="Выберите устройства для комплекта:" FontWeight="Bold"/>
+					<TextBlock Text="• Базовая стоимость - сумма цен устройств"/>
+					<TextBlock Text="• Скидка: 3-4 устройства - 5%, 5-6 - 10%, 7+ - 15%"/>
+					<TextBlock Text="• Надбавка +8% если есть устройства безопасности"/>
+					<TextBlock Text="• Минимальная цена: 1 000 рублей"/>
+				</StackPanel>
+			</Border>
+
+			<TextBlock Text="Итоговая стоимость: 0.00₽" FontSize="16" FontWeight="Bold" Foreground="#27AE60"/>
+		</StackPanel>
+	</Grid>
+</UserControl>

@@ -1,0 +1,36 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="srez2.Views.MainWindow"
+        Title="УмныйДомТех - Каталог устройств"
+        Width="1000" Height="600">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header с кнопками навигации -->
+        <Border Grid.Row="0" Background="#2C3E50" Padding="20,15">
+            <StackPanel Orientation="Horizontal" Spacing="15">
+                <TextBlock Text="УмныйДомТех" 
+                          Foreground="White" FontSize="18" FontWeight="Bold"
+                          VerticalAlignment="Center"/>
+                
+                <Button Content=" Устройства" Click="OnDevicesClick" 
+                        Background="#3498DB" Foreground="White" Padding="15,8"/>
+                
+                <Button Content=" Категории" Click="OnCategoriesClick" 
+                        Background="#3498DB" Foreground="White" Padding="15,8"/>
+                
+                <Button Content=" Калькулятор" Click="OnCalculatorClick" 
+                        Background="#3498DB" Foreground="White" Padding="15,8"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Область контента -->
+        <Border Grid.Row="1" Background="#F5F5F5">
+            <ContentControl Content="{Binding CurrentPage}"/>
+        </Border>
+    </Grid>
+</Window>
